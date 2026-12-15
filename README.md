@@ -1,5 +1,7 @@
 # 社内ツールランチャー（iOS）
 
+<img width="1170" height="2532" alt="iphone" src="https://github.com/user-attachments/assets/bf645750-40ee-43d6-87e8-53e863bd684b" />
+
 社内のWebツールをスマホから素早く開くためのランチャーアプリです。
 URLの追加・削除、JSONからの一括読み込み、長押しドラッグでの並び替えに対応しています。
 
